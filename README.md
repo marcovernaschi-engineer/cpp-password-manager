@@ -9,7 +9,7 @@ A console-based password manager written in C++.
 - Delete accounts
 - Search accounts by website
 - Sort accounts by website
-- Saved accounts to file
+- Save accounts to file
 - Load accounts from file
 - Hidden password input
 
