@@ -21,9 +21,7 @@ A console-based password manager written in C++.
 - Algorithms
 
 ## Purpose
-
 This project was built to practice fundamental C++ concepts such as:
-
 - functions
 - vectors
 - file management
@@ -36,16 +34,3 @@ Compile the program:
 
 ```bash
 g++ main.cpp -o manager
-
-Run the program:
-./manager
-
-PROJECT STRUCTURE
-cpp-password-manager/
-│
-├── main.cpp
-├── README.md
-└── accounts.txt
-
-Author
-Marco Vernaschi
